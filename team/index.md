@@ -14,16 +14,16 @@ The astroparticle physics group at the Institute of Nuclear and Particle Physics
 ## Researchers
 
 {% include list.html data="members" component="portrait" filter="role == 'pi' or role == 'researcher'" %}
-{% include section.html background="images/background.jpg" dark=true %}
 
 ## PhD Candidates
 
 {% include list.html data="members" component="portrait" filter="role == 'phd'" %}
-{% include section.html background="images/background.jpg" dark=true %}
+
 ## Students
 
 {% include list.html data="members" component="portrait" filter="role == 'BSc'" %}
 {% include list.html data="members" component="portrait" filter="role == 'MSc'" %}
+
 {% include section.html background="images/background.jpg" dark=true %}
 
 ## Alumni
