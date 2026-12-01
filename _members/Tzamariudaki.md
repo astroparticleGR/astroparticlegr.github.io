@@ -1,7 +1,7 @@
 ---
 name: Ekaterini Tzamariudaki
 image: images/tzamariudaki.jpg
-role: Director of Research
+role: researcher
 affiliation: INPP, NCSR "Demokritos"
 aliases:
   - E. Tzamariudaki
