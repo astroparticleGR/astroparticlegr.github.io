@@ -29,13 +29,5 @@ The astroparticle physics group at the Institute of Nuclear and Particle Physics
 
 ## Alumni
 
-{% capture content %}
-
-{% include figure.html image="images/photo.jpg" %}
-{% include figure.html image="images/photo.jpg" %}
-{% include figure.html image="images/photo.jpg" %}
-
-{% endcapture %}
-
-{% include grid.html style="square" content=content %}
+{% include list.html data="members" component="portrait" style="small" filter="role == 'alum'" %}
 
