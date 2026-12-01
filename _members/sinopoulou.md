@@ -2,12 +2,13 @@
 name: Anna Sinopoulou
 image: images/sinopoulou.jpg
 role: alum
-description: Former PhD Student
+description: PhD, now at INFN-LNS
 affiliation: INPP, NCSR "Demokritos"
 aliases:
   - A. Sinopoulou
   - A Sinopoulou
 links:
+  linkedin: anna-sinopoulou-phd-6710328b
 ---
 
-Anna Sinopoulou — former PhD student in the Astroparticle Physics group at INPP, NCSR "Demokritos", and full member of the KM3NeT collaboration. She holds an integrated Master of Engineering in Applied Mathematical and Physical Sciences (2016) and an M.Sc. in Physics and Applications (2018) from NTUA, and carried out a research internship at the Erlangen Centre for Astroparticle Physics, where she studied the photomultiplier response of the first KM3NeT/ORCA detection unit. Her earlier work addressed the detection of very-high-energy neutrinos with the GRBNeT array and the optimisation of the KM3NeT detector for high-energy neutrinos. Her PhD work focused on data from the first KM3NeT/ARCA detection units, defining selection criteria for well-reconstructed events and identifying neutrino candidates.
+PhD research (NTUA, 2022) carried out in the Astroparticle Physics group at INPP, NCSR "Demokritos": [*Study of the KM3NeT/ARCA Neutrino Telescope first data and study of the diffuse astrophysical neutrino flux*](https://www.didaktorika.gr/eadd/handle/10442/53243). The thesis analyses the first data of KM3NeT/ARCA, covering atmospheric muon background rejection, neutrino candidate selection and the sensitivity to the diffuse astrophysical neutrino flux.
