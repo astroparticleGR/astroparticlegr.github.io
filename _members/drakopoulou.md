@@ -2,6 +2,7 @@
 name: Evangelia Drakopoulou
 image: images/drakopoulou.jpg
 role: researcher
+description: Senior Researcher
 affiliation: INPP, NCSR "Demokritos"
 aliases:
   - E. Drakopoulou
