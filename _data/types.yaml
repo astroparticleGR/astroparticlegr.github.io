@@ -78,6 +78,12 @@ orcid:
   tooltip: ORCID
   link: https://orcid.org/$VALUE
 
+inspire:
+  icon: fa-solid fa-book-open
+  text: INSPIRE-HEP
+  tooltip: INSPIRE-HEP
+  link: https://inspirehep.net/authors/$VALUE
+  
 google-scholar:
   icon: fa-brands fa-google
   text: Google Scholar
