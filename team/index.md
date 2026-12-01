@@ -13,7 +13,8 @@ The astroparticle physics group at the Institute of Nuclear and Particle Physics
 
 ## Researchers
 
-{% include list.html data="members" component="portrait" filter="role == 'pi' or role == 'researcher'" %}
+{% include list.html data="members" component="portrait" filter="role == 'pi'" %}
+{% include list.html data="members" component="portrait" filter="role == 'researcher'" %}
 
 ## PhD Candidates
 
