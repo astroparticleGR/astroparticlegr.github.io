@@ -18,7 +18,6 @@ Researchers
 
 {% include section.html background="images/background.jpg" dark=true %}
 
-----------------
 PhD Students
 {% capture html %} {% include team-list.html group="current" role="phd" %} {% include team-list.html group="current" role="postdoc" %} {% endcapture %}
 
@@ -30,14 +29,13 @@ Students
 
 {% include centerer.html html=html %}
 
------------------
 Alumni
 
 {% capture html %} {% include team-list.html group="alum" %} {% endcapture %}
 
 {% include centerer.html html=html %}
 
-<!---
+
 {% include section.html %}
 
 {% capture content %}
@@ -49,4 +47,4 @@ Alumni
 {% endcapture %}
 
 {% include grid.html style="square" content=content %}
---->
+
