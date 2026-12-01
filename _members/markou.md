@@ -2,6 +2,7 @@
 name: Christos Markou
 image: images/markou.jpg
 role: pi
+description: Group Leader, Director of Research
 affiliation: INPP, NCSR "Demokritos"
 aliases:
   - C. Markou
@@ -9,6 +10,7 @@ aliases:
 links:
   home-page: "http://www.inp.demokritos.gr/staff-members/christos-markou/"
   orcid: ""
+  inspire: ""
 ---
 
 Dr. Christos Markou — Director of Research specialising in astroparticle physics, instrumentation, distributed computing and signal processing. Dr. Markou studied at Imperial College, University of London, UK, obtaining his B.Sc. (1985) and Ph.D. (1989) degrees in Physics. During his career, he has participated in several high energy particle physics experiments, at CERN, Geneva and DESY, Hamburg, and lately at KM3NeT. Before joining NCSR “D” he has held appointments at Imperial College and CERN.
