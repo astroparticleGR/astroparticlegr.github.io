@@ -18,25 +18,16 @@ Researchers
 
 {% include section.html background="images/background.jpg" dark=true %}
 
-PhD Students
-{% capture html %} {% include team-list.html group="current" role="phd" %} {% include team-list.html group="current" role="postdoc" %} {% endcapture %}
+PhD Candidates
 
-{% include centerer.html html=html %}
+{% include list.html data="members" component="portrait" filter="role == 'phd'" %}
 
 Students
 
-{% capture html %} {% include team-list.html group="current" role="assist" %} {% include team-list.html group="current" role="intern" %} {% include team-list.html group="current" role="master" %} {% include team-list.html group="current" role="bachelor" %} {% endcapture %}
-
-{% include centerer.html html=html %}
+{% include list.html data="members" component="portrait" filter="role == 'BSc'" %}
+{% include list.html data="members" component="portrait" filter="role == 'MSc'" %}
 
 Alumni
-
-{% capture html %} {% include team-list.html group="alum" %} {% endcapture %}
-
-{% include centerer.html html=html %}
-
-
-{% include section.html %}
 
 {% capture content %}
 
