@@ -11,13 +11,33 @@ The astroparticle physics group at the Institute of Nuclear and Particle Physics
 
 {% include section.html %}
 
+Researchers
+
 {% include list.html data="members" component="portrait" filter="role == 'pi'" %}
 {% include list.html data="members" component="portrait" filter="role != 'pi'" %}
 
 {% include section.html background="images/background.jpg" dark=true %}
 
+----------------
+PhD Students
+{% capture html %} {% include team-list.html group="current" role="phd" %} {% include team-list.html group="current" role="postdoc" %} {% endcapture %}
+
+{% include centerer.html html=html %}
+
+Students
+
+{% capture html %} {% include team-list.html group="current" role="assist" %} {% include team-list.html group="current" role="intern" %} {% include team-list.html group="current" role="master" %} {% include team-list.html group="current" role="bachelor" %} {% endcapture %}
+
+{% include centerer.html html=html %}
+
+-----------------
 Alumni
 
+{% capture html %} {% include team-list.html group="alum" %} {% endcapture %}
+
+{% include centerer.html html=html %}
+
+<!---
 {% include section.html %}
 
 {% capture content %}
@@ -29,3 +49,4 @@ Alumni
 {% endcapture %}
 
 {% include grid.html style="square" content=content %}
+--->
