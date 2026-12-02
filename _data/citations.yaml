@@ -5431,8 +5431,8 @@
   plugin: orcid.py
   file: orcid.yaml
 - id: doi:10.1140/epjc/s10052-025-14513-2
-  title: Measurement of the atmospheric $$\nu _{\mu }$$ flux with six detection units
-    of KM3NeT/ORCA
+  title: Measurement of the atmospheric $$\nu _{\mu }$$ flux with six detection units\
+    \ of KM3NeT/ORCA
   authors:
   - The KM3NeT Collaboration
   publisher: The European Physical Journal C
