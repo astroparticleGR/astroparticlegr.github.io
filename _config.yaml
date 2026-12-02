@@ -14,8 +14,6 @@ proofer: false
 # site social media and other links
 links:
   email: appinpp.group@gmail.com
-  orcid: ""
-  google-scholar: ""
   github: astroparticleGR
   
 
