@@ -7,15 +7,15 @@
 # ---------- Open topics (examples, edit or replace) ----------
 
 - status: open
-  title: Per-event uncertainty quantification for GNN-based reconstruction
+  title: Comparison of ML architectures for event reconstruction and classification in neutrino telescopes
   subtitle: MSc / PhD · KM3NeT/ARCA
-  description: Develop and validate per-event uncertainty estimates (ensembles, learned output densities) for graph neural network energy reconstruction, and study their impact on physics analyses.
+  description: Benchmark graph neural networks (such as DynEdge) against transformer-based models for energy and direction reconstruction and event classification, comparing resolution, robustness to simulation–data differences and computational cost.
   link: contact
 
 - status: open
-  title: GNN vertex and direction reconstruction for ANNIE
-  subtitle: BSc / MSc · ANNIE (Fermilab)
-  description: Apply graph neural networks to reconstruct neutrino interaction vertices and directions in a gadolinium-loaded water Cherenkov detector and compare with likelihood-based methods.
+  title: LLM-based agent for literature-driven improvement of open-source neutrino-telescope software
+  subtitle: BSc / MSc · ML and software
+  description: Develop an agent built on large language models that searches recent publications for methods relevant to open-source tools/simulations used in neutrino telescopes, and proposes, implements and tests improvements, with human review and benchmarks to validate each change.
   link: contact
 
 - status: open
@@ -40,15 +40,15 @@
 
 - status: ongoing
   level: MSc
-  student: A. Mavrogiannis
-  years: 2025–2026
-  title: Bayesian inference for the diffuse astrophysical neutrino flux with KM3NeT
+  student: A. Mavromati
+  years: 2026–2027
+  title: Estimating the Effect of a Graph Neural Network-based Event Reconstruction on KM3NeT/ARCA21 Physics Analyses
 
-- status: ongoing
-  level: MSc
-  student: E. L. Liogka
-  years: 2025–2026
-  title: Diffuse neutrino flux and neutrino-induced showers with KM3NeT
+- status: completed
+  level: BSc
+  student: E. Tamvaklidou
+  years: 2026–2027
+  title: Diffuse neutrino flux and neutrino-induced showers with KM3NeT/ARCA21-30
 
 # ---------- Completed ----------
 
@@ -85,10 +85,30 @@
   link: https://www.didaktorika.gr/eadd/handle/10442/46179
 
 - status: completed
+  level: PhD
+  student: E. Drakopoulou
+  years: 2016
+  institution: NTUA
+  title: Muon and Neutrino Energy Reconstruction for KM3NeT
+  link: https://dspace.lib.ntua.gr/xmlui/handle/123456789/42193
+
+- status: completed
+  level: MSc
+  student: A. Mavrogiannis
+  years: 2026
+  title: Bayesian inference for the diffuse astrophysical neutrino flux with KM3NeT
+
+- status: completed
+  level: MSc
+  student: E. L. Liogka
+  years: 2026
+  title: Diffuse neutrino flux and neutrino-induced showers with KM3NeT
+  
+- status: completed
   level: MSc
   student: C. Karagiannis
   years: 2025
-  title: Diffuse neutrino flux and ML-based classification with KM3NeT/ARCA
+  title: KM3NeT ARCA expectations for the diffuse astrophysical neutrino flux
 
 - status: completed
   level: MSc
