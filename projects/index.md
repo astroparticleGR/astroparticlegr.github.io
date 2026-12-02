@@ -2,14 +2,14 @@
 title: Projects
 nav:
   order: 2
-  tooltip: Software, datasets, and more
+  tooltip: Software, instrumentation and training
 ---
 
 # {% include icon.html icon="fa-solid fa-wrench" %}Projects
 
-From deep learning algorithms that reconstruct particle properties and identify rare signals in real time to open-source tools that make raw detector data AI-ready, our projects turn physics data into results - with applications reaching beyond neutrino physics into imaging and sensing.
+From graph neural networks that reconstruct neutrino events, to open-source tools that make raw detector data ML-ready, to the integration and testing of deep-sea optical modules, our projects turn detector data into physics results, with applications beyond neutrino physics in imaging and sensing.
 
-{% include tags.html tags="publication, resource, website" %}
+{% include tags.html tags="software, machine learning, instrumentation, training" %}
 
 {% include search-info.html %}
 
