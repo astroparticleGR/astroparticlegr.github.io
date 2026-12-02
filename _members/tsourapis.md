@@ -2,7 +2,7 @@
 name: Vassilis Tsourapis
 image: images/tsourapis.jpg
 role: alum
-description: Former PhD Student, now Data Scientist
+description: PhD 2025, now Data Scientist
 affiliation:
 aliases:
   - V. Tsourapis
