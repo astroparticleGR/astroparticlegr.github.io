@@ -1,9 +1,63 @@
 - title: ROOT2Data
-  subtitle: Convert .root files to AI-ready data formats
+  subtitle: Convert ROOT files to ML-ready data formats
   group: featured
   image: images/root2data.jpg
   link: https://github.com/appINPP/root2data
-  description: Python toolset for converting ROOT files to to HDF5/ SQLite/ Parquet. It includes functionalities for reading data from ROOT files branches and saving them as other file formats.
-  repo: greenelab/lab-website-template
+  description: Open-source Python toolset for converting ROOT files to HDF5, SQLite and Parquet, reading branches from ROOT files and writing them in formats used by ML workflows.
+  repo: appINPP/root2data
   tags:
-    - resource
+    - software
+
+- title: GNN reconstruction for neutrino telescopes
+  subtitle: KM3NeT/ARCA and ANNIE
+  group: featured
+  link: https://evangeliadrakopoulou.netlify.app/project/km3net/
+  description: Graph neural networks (DynEdge in GraphNeT, OrcaNet) for energy, vertex and direction reconstruction, with per-event uncertainty estimation and explainability studies.
+  tags:
+    - machine learning
+
+- title: SpecCluster
+  subtitle: Clustering and visualisation of XRF maps and spectra
+  group: featured
+  link: https://doi.org/10.5281/zenodo.17579433
+  description: Open-source desktop application that applies clustering methods to X-ray fluorescence maps and spectra, an example of our ML methods applied beyond neutrino physics.
+  tags:
+    - software
+
+- title: Acoustic neutrino detection
+  subtitle: Simulation and signal detection in the deep sea
+  description: Python simulation pipeline for acoustic pulses from ultra-high-energy neutrino showers, based on ACORNE software, with signal-detection tests on deep-sea recordings from offshore Pylos.
+  tags:
+    - software
+
+- title: DOMLab
+  subtitle: KM3NeT optical module integration and testing
+  description: INPP laboratory for the assembly, calibration and testing of KM3NeT Digital Optical Modules, with pressure testing of deep-sea components up to 600 bar.
+  tags:
+    - instrumentation
+
+- title: Automated PMT surface scanner
+  subtitle: Photomultiplier characterisation
+  description: Arduino-based scanner for automated, repeatable characterisation of photomultiplier surface response.
+  tags:
+    - instrumentation
+
+- title: ANNIE ML integration
+  subtitle: ML-based reconstruction in the ANNIE analysis software
+  description: Python ML algorithms for neutron-capture identification and muon reconstruction, integrated into the ANNIE C++ analysis framework using Docker.
+  tags:
+    - software
+    - machine learning
+
+- title: AI internships and mentorship
+  subtitle: Research training for students
+  link: https://evangeliadrakopoulou.netlify.app/project/ai-internships-mentorship/
+  description: Supervised projects on ML-based reconstruction, classification and uncertainty estimation for BSc, MSc and PhD students and interns, many leading to theses and conference contributions.
+  tags:
+    - training
+
+- title: Python and Machine Learning Bootcamp
+  subtitle: Hands-on training at INPP
+  description: Introductory bootcamp on Python programming and machine learning, first organised by the group in 2022.
+  tags:
+    - training
