@@ -2,7 +2,7 @@
 name: Christos Bagatelas
 image: images/bagatelas.jpg
 role: technical
-description: Scientific Support Stuff
+description: Scientific Support Staff
 affiliation: INPP, NCSR "Demokritos"
 aliases:
   - C. Bagatelas
