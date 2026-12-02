@@ -60,10 +60,15 @@ We welcome collaborations on neutrino physics analyses, machine learning for opt
 
 {% include section.html %}
 
-## All
+## All publications
+
+<details>
+<summary><strong>Show all publications</strong></summary>
 
 {% include search-box.html %}
 
 {% include search-info.html %}
 
 {% include list.html data="citations" component="citation" style="rich" %}
+
+</details>
