@@ -19,10 +19,9 @@
 
 - id: doi:10.1140/epjc/s10052-025-14513-2
   group: featured
+  title: Measurement of the atmospheric νμ flux with six detection units of KM3NeT/ORCA
   authors:
     - The KM3NeT Collaboration
-  tags:
-    - KM3NeT
 
 - id: arxiv:2510.26050
   authors:
