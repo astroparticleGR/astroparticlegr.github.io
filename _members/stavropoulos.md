@@ -2,7 +2,7 @@
 name: Dimitris Stavropoulos
 image: images/stavropoulos.jpg
 role: alum
-description: Former PhD Student, now Quantitative Analyst
+description: PhD 2024, now Quantitative Analyst
 affiliation: 
 aliases:
   - D. Stavropoulos
