@@ -12,6 +12,12 @@ We are located at the Institute of Nuclear & Particle Physics, 1st floor, Buildi
 {%
   include button.html
   type="email"
+  text="APP group email"
+  link="appinpp.group@gmail.com"
+%}
+{%
+  include button.html
+  type="email"
   text="INPP secretariat"
   link="gkarel@inp.demokritos.gr"
 %}
