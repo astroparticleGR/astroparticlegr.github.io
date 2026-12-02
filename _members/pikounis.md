@@ -2,7 +2,7 @@
 name: Konstantinos Pikounis
 image: images/pikounis.jpg
 role: alum
-description: Former PhD Student
+description: Former PhD Student, now Head of AI R&D
 affiliation: INPP, NCSR "Demokritos"
 aliases:
   - K. Pikounis
