@@ -48,16 +48,6 @@ biomimetic coatings, smart fibers, and graded seals for subsea communications
 
 {% include section.html %}
 
-## PhD theses
-
-- V. Tsourapis (NTUA, 2025), [*Development of methods and study of the neutrino flux with the KM3NeT neutrino telescope*](https://www.didaktorika.gr/eadd/handle/10442/60033)
-- D. Stavropoulos (NTUA, 2024), [*Measurement of the atmospheric muon neutrino flux with the KM3NeT/ORCA6 detector*](https://www.didaktorika.gr/eadd/handle/10442/57393)
-- A. Sinopoulou (NTUA, 2022), [*Study of the KM3NeT/ARCA Neutrino Telescope first data and study of the diffuse astrophysical neutrino flux*](https://www.didaktorika.gr/eadd/handle/10442/53243)
-- K. Pikounis (NTUA, 2019), [*Study of the discovery potential of the KM3NeT/ARCA neutrino telescope to the diffuse astrophysical high energy neutrino flux*](https://www.didaktorika.gr/eadd/handle/10442/46179)
-- E. Drakopoulou (NTUA, 2016) [*Muon and Neutrino Energy Reconstruction for KM3NeT*](https://dspace.lib.ntua.gr/xmlui/handle/123456789/42193)
-
-{% include section.html %}
-
 ## Work with us
 
 We welcome collaborations on neutrino physics analyses, machine learning for optical and acoustic sensing, statistical methods and deep-sea instrumentation, and we are always happy to hear from prospective BSc, MSc and PhD students. [Get in touch](contact).
