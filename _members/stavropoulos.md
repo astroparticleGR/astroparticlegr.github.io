@@ -2,7 +2,7 @@
 name: Dimitris Stavropoulos
 image: images/stavropoulos.jpg
 role: alum
-description: Former PhD Student
+description: Former PhD Student, now Quantitative Analyst
 affiliation: INPP, NCSR "Demokritos"
 aliases:
   - D. Stavropoulos
