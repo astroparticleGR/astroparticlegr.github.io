@@ -7,7 +7,7 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-graduation-cap" %}Theses
 
-We supervise BSc, MSc and PhD theses in neutrino physics, machine learning, statistical methods and detector instrumentation. Students from physics, engineering and computer science are welcome. If a topic interests you, or you would like to propose your own, [get in touch](contact).
+We supervise BSc, MSc and PhD theses in neutrino physics, machine learning, statistical methods and detector instrumentation. Students from physics, engineering and computer science are welcome. If a topic interests you, or you would like to propose your own, [get in touch]({{ "contact" | relative_url }}).
 
 {% include section.html %}
 
