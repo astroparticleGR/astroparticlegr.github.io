@@ -2,7 +2,7 @@
 name: Stavroula Tsagkli
 image: images/tsagkli.jpg
 role: technical
-description: Scientific Support Stuff
+description: Scientific Support Staff
 affiliation: INPP, NCSR "Demokritos"
 aliases:
   - S. Tsagkli
