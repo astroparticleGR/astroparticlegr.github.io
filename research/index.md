@@ -50,7 +50,7 @@ biomimetic coatings, smart fibers, and graded seals for subsea communications
 
 ## Work with us
 
-We welcome collaborations on neutrino physics analyses, machine learning for optical and acoustic sensing, statistical methods and deep-sea instrumentation, and we are always happy to hear from prospective BSc, MSc and PhD students. [Get in touch](contact).
+We welcome collaborations on neutrino physics analyses, machine learning for optical and acoustic sensing, statistical methods and deep-sea instrumentation, and we are always happy to hear from prospective BSc, MSc and PhD students. [get in touch]({{ "contact" | relative_url }}).
 
 {% include section.html %}
 
