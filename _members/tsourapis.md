@@ -3,7 +3,7 @@ name: Vassilis Tsourapis
 image: images/tsourapis.jpg
 role: alum
 description: Former PhD Student, now Data Scientist
-affiliation: INPP, NCSR "Demokritos"
+affiliation:
 aliases:
   - V. Tsourapis
   - V Tsourapis
