@@ -98,7 +98,7 @@ Senior researchers, technical staff and students working across KM3NeT, ANNIE an
 
 {%
   include feature.html
-  image="images/INPP.jpg"
+  image="images/team.jpg"
   link="team"
   title="Our Team"
   flip=true
