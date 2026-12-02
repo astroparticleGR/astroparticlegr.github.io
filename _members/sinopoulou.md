@@ -2,7 +2,7 @@
 name: Anna Sinopoulou
 image: images/sinopoulou.jpg
 role: alum
-description: PhD, now at INFN-LNS
+description: PhD, now Senior AI Project Manager at Antenna Group
 affiliation: INPP, NCSR "Demokritos"
 aliases:
   - A. Sinopoulou
