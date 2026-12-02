@@ -2,7 +2,7 @@
 name: Konstantinos Pikounis
 image: images/pikounis.jpg
 role: alum
-description: Former PhD Student, now Head of AI R&D
+description: PhD 2019, now Head of AI R&D
 affiliation: 
 aliases:
   - K. Pikounis
