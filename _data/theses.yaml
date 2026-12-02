@@ -1,0 +1,121 @@
+# Theses shown on the Theses page.
+# status: open | ongoing | completed
+# level: PhD | MSc | BSc
+# Fields: title, student, level, years, institution, link (optional),
+#         description (open topics), subtitle (open topics, shown under the title)
+
+# ---------- Open topics (examples, edit or replace) ----------
+
+- status: open
+  title: Per-event uncertainty quantification for GNN-based reconstruction
+  subtitle: MSc / PhD · KM3NeT/ARCA
+  description: Develop and validate per-event uncertainty estimates (ensembles, learned output densities) for graph neural network energy reconstruction, and study their impact on physics analyses.
+  link: contact
+
+- status: open
+  title: GNN vertex and direction reconstruction for ANNIE
+  subtitle: BSc / MSc · ANNIE (Fermilab)
+  description: Apply graph neural networks to reconstruct neutrino interaction vertices and directions in a gadolinium-loaded water Cherenkov detector and compare with likelihood-based methods.
+  link: contact
+
+- status: open
+  title: Machine learning for deep-sea acoustic signals
+  subtitle: BSc / MSc · Acoustic sensing
+  description: Detect and classify transient acoustic signals in deep-sea recordings, from ultra-high-energy neutrino signatures to sounds of the marine environment.
+  link: contact
+
+# ---------- Ongoing ----------
+
+- status: ongoing
+  level: PhD
+  student: C. Karagiannis
+  years: 2026–
+  title: Measurement of the diffuse astrophysical neutrino flux with KM3NeT/ARCA
+
+- status: ongoing
+  level: PhD
+  student: M. Lazarou
+  years: 2026–
+  title: Detection and classification of underwater acoustic signals with machine learning
+
+- status: ongoing
+  level: MSc
+  student: A. Mavrogiannis
+  years: 2025–2026
+  title: Bayesian inference for the diffuse astrophysical neutrino flux with KM3NeT
+
+- status: ongoing
+  level: MSc
+  student: E. L. Liogka
+  years: 2025–2026
+  title: Diffuse neutrino flux and neutrino-induced showers with KM3NeT
+
+# ---------- Completed ----------
+
+- status: completed
+  level: PhD
+  student: V. Tsourapis
+  years: 2025
+  institution: NTUA
+  title: Development of methods and study of the neutrino flux with the KM3NeT neutrino telescope
+  link: https://www.didaktorika.gr/eadd/handle/10442/60033
+
+- status: completed
+  level: PhD
+  student: D. Stavropoulos
+  years: 2024
+  institution: NTUA
+  title: Measurement of the atmospheric muon neutrino flux with the KM3NeT/ORCA6 detector
+  link: https://www.didaktorika.gr/eadd/handle/10442/57393
+
+- status: completed
+  level: PhD
+  student: A. Sinopoulou
+  years: 2022
+  institution: NTUA
+  title: Study of the KM3NeT/ARCA Neutrino Telescope first data and study of the diffuse astrophysical neutrino flux
+  link: https://www.didaktorika.gr/eadd/handle/10442/53243
+
+- status: completed
+  level: PhD
+  student: K. Pikounis
+  years: 2019
+  institution: NTUA
+  title: Study of the discovery potential of the KM3NeT/ARCA neutrino telescope to the diffuse astrophysical high energy neutrino flux
+  link: https://www.didaktorika.gr/eadd/handle/10442/46179
+
+- status: completed
+  level: MSc
+  student: C. Karagiannis
+  years: 2025
+  title: Diffuse neutrino flux and ML-based classification with KM3NeT/ARCA
+
+- status: completed
+  level: MSc
+  student: E. Tragia
+  years: 2024
+  title: Neutrino energy reconstruction with graph neural networks in KM3NeT
+
+- status: completed
+  level: MSc
+  student: E. Androutsou
+  years: 2023
+  title: GNN-based event reconstruction and classification in KM3NeT
+
+- status: completed
+  level: BSc
+  student: E. Giannakis
+  years: 2025
+  title: Muon energy reconstruction with graph neural networks in ANNIE
+
+- status: completed
+  level: BSc
+  student: P. Gkotsis
+  years: 2024
+  title: Comparison of DynEdge and OrcaNet for energy reconstruction in KM3NeT/ARCA
+
+- status: completed
+  level: BSc
+  student: P. Sakkou
+  years: 2023
+  title: Deep-learning vertex reconstruction for the ANNIE water Cherenkov detector
