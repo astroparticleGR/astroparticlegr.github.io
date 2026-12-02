@@ -97,18 +97,21 @@
   student: A. Mavrogiannis
   years: 2026
   title: Bayesian inference for the diffuse astrophysical neutrino flux with KM3NeT
+  link: https://dspace.lib.ntua.gr/xmlui/handle/123456789/66049?show=full 
 
 - status: completed
   level: MSc
   student: E. L. Liogka
   years: 2026
   title: Diffuse neutrino flux and neutrino-induced showers with KM3NeT
+  link: https://drive.google.com/file/d/1LU9YaScS8kEy4QLG7e4N_phiGb5s5ZWq/view?usp=share_link 
   
 - status: completed
   level: MSc
   student: C. Karagiannis
   years: 2025
   title: KM3NeT ARCA expectations for the diffuse astrophysical neutrino flux
+  link: https://dspace.lib.ntua.gr/xmlui/handle/123456789/64647
 
 - status: completed
   level: MSc
@@ -121,6 +124,7 @@
   student: E. Androutsou
   years: 2023
   title: GNN-based event reconstruction and classification in KM3NeT
+  link: https://dspace.lib.ntua.gr/xmlui/handle/123456789/60355 
 
 - status: completed
   level: BSc
@@ -133,6 +137,7 @@
   student: P. Gkotsis
   years: 2024
   title: Comparison of DynEdge and OrcaNet for energy reconstruction in KM3NeT/ARCA
+  link: https://dspace.lib.ntua.gr/xmlui/handle/123456789/61560 
 
 - status: completed
   level: BSc
