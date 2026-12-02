@@ -3,7 +3,7 @@ name: Anna Sinopoulou
 image: images/sinopoulou.jpg
 role: alum
 description: PhD, now Senior AI Project Manager
-affiliation: INPP, NCSR "Demokritos"
+affiliation: 
 aliases:
   - A. Sinopoulou
   - A Sinopoulou
