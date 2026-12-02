@@ -2,7 +2,7 @@
 name: Anna Sinopoulou
 image: images/sinopoulou.jpg
 role: alum
-description: PhD, now Senior AI Project Manager
+description: PhD 2022, now Senior AI Project Manager
 affiliation: 
 aliases:
   - A. Sinopoulou
