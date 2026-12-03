@@ -5420,16 +5420,6 @@
   orcid: 0000-0003-2493-8039
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.48550/arXiv.2504.09119
-  title: "Measurement of the atmospheric $\u03BD_\u03BC$ flux with six detection units\
-    \ of KM3NeT/ORCA"
-  authors: []
-  publisher: arXiv
-  date: '2025-01-01'
-  link: https://doi.org/hcvcrf
-  orcid: 0000-0003-2493-8039
-  plugin: orcid.py
-  file: orcid.yaml
 - id: doi:10.1140/epjc/s10052-025-14513-2
   title: "Measurement of the atmospheric \u03BD\u03BC flux with six detection units\
     \ of KM3NeT/ORCA"
