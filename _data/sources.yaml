@@ -1,12 +1,14 @@
 # Publications shown on the Research page.
 # Add papers by DOI (doi:...) or arXiv ID (arxiv:...).
 # "group: featured" puts a paper in the Highlighted section.
+# "image" shows a picture next to the paper.
 # For collaboration papers, "authors" replaces the long author list.
 - id: doi:10.48550/arXiv.2504.09119
   remove: true
-  
+
 - id: doi:10.1038/s41586-024-08543-1
   group: featured
+  image: images/VHE_neutrino2025.jpg
   authors:
     - The KM3NeT Collaboration
   tags:
@@ -14,23 +16,21 @@
 
 - id: arxiv:2608.06163
   group: featured
+  image: images/ARCA6_21.jpg
   authors:
     - The KM3NeT Collaboration
+    - V. Tsourapis, L. Kalousis
   tags:
     - KM3NeT
-
+    - machine learning
+    
 - id: doi:10.1140/epjc/s10052-025-14513-2
   group: featured
+  image: images/ORCA6.jpg
   title: Measurement of the atmospheric νμ flux with six detection units of KM3NeT/ORCA
   authors:
     - The KM3NeT Collaboration
-
-- id: arxiv:2510.26050
-  authors:
-    - The ANNIE Collaboration
-  tags:
-    - ANNIE
-
-- id: arxiv:1710.05668
-  tags:
+    - D. Stavropoulos
+    tags:
+    - KM3NeT
     - machine learning
