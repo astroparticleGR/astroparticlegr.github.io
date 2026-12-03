@@ -17,9 +17,10 @@
 - id: arxiv:2608.06163
   group: featured
   image: images/ARCA6_21.jpg
-  authors:
+    authors:
     - The KM3NeT Collaboration
-    - V. Tsourapis, L. Kalousis
+    - V. Tsourapis
+    - L. Kalousis
   tags:
     - KM3NeT
     - machine learning
@@ -31,6 +32,9 @@
   authors:
     - The KM3NeT Collaboration
     - D. Stavropoulos
-    tags:
+  tags:
     - KM3NeT
     - machine learning
+
+- id: issn:18248039
+  remove: true   
