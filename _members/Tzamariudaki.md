@@ -10,7 +10,7 @@ aliases:
 links:
   email: katerina@inp.demokritos.gr
   home-page: "http://www.inp.demokritos.gr/staff-members/ekaterini-tzamariudaki/"
-  orcid: 
+  orcid: 0000-0001-5912-4217
 ---
 
 Dr. Ekaterini Tzamariudaki — Director of Research in neutrino astronomy at INPP, NCSR "Demokritos", which she joined at the end of 2008. 
