@@ -113,9 +113,27 @@ Senior researchers, technical staff and students working across KM3NeT, ANNIE an
 
 {% include section.html %}
 
+## Areas of expertise
+
+- **Detector instrumentation and testing** — DOMLab integration and calibration of deep-sea optical modules, pressure testing to 600 bar (for deep-sea and other high-pressure applications), automated photomultiplier characterisation
+- **Machine learning for large-scale data** — graph and deep neural network reconstruction, per-event uncertainty estimation, explainability
+- **Acoustic and environmental sensing** — autonomous hydrophone networks,  data reduction, real-time source identification
+- **Open-source tools** — [ROOT2Data](https://github.com/appINPP/root2data) for ML-ready conversion of detector data and [SpecCluster](https://doi.org/10.5281/zenodo.17579433) for spectral clustering, examples of our ML methods transferable beyond neutrino physics
+
+{% include section.html %}
+
+## Track record
+
+| Project | Funder | Our role | Period |
+|---|---|---|---|
+| ISEO, Messinia environmental observatory (MIS 5060255) | Peloponnese Region, NSRF 2014-2020 (EU co-financed) | Coordinator | 2021-2023 |
+| KM3NeT | European research infrastructure (ESFRI) | Founding member | 2011 - Today |
+
+{% include section.html %}
+
 ## Work with us
 
-We welcome collaborations on neutrino physics analyses, machine learning for optical and acoustic sensing, statistical methods and deep-sea instrumentation.
+We welcome partnerships on joint funding proposals, including Horizon Europe, as well as collaborations on neutrino physics analyses, machine learning for optical and acoustic sensing, statistical methods and deep-sea instrumentation.
 
 {%
   include button.html
