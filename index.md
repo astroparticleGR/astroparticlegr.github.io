@@ -38,7 +38,7 @@ A neutrino of several hundred PeV reached KM3NeT/ARCA in 2023, the most energeti
 
 {% capture text %}
 
-A graph neural network can reconstruct a neutrino's energy, but a physics measurement needs more than a number. We work on per-event uncertainties, explainability and robustness to simulation-data differences, so that ML results can carry a systematic error budget.
+A graph neural network can reconstruct a particle's property, such as energy or direction, but a physics measurement needs more than a number. We work on per-event uncertainties, explainability and robustness to simulation-data differences, so that ML results can carry a systematic error budget.
 
 {%
   include button.html
