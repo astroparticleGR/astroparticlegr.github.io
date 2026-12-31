@@ -137,7 +137,7 @@ Open BSc, MSc and PhD topics in neutrino physics, machine learning and instrumen
 
 ## Areas of expertise
 
-- **Sensors instrumentation and testing** — Digital Optical Modules (DOM) Lab: integration and calibration of deep-sea optical modules, pressure testing of deep-sea components in a chamber rated to 600 bar, also available for other high-pressure qualification work, automated photomultiplier characterisation
+- **Sensors instrumentation and testing** — Digital Optical Modules (DOM) Lab: integration and calibration of deep-sea optical modules, automated photomultiplier characterisation, pressure testing of deep-sea components in a chamber rated to 600 bar, also available for other high-pressure qualification work
 - **Machine learning for large-scale data** — graph and deep neural network reconstruction, per-event uncertainty estimation, explainability
 - **Acoustic and environmental sensing** — autonomous hydrophone networks, on-board data reduction, real-time source identification
 - **Open-source tools** — [ROOT2Data](https://github.com/appINPP/root2data) for ML-ready conversion of detector data and [SpecCluster](https://doi.org/10.5281/zenodo.17579433) for spectral clustering of X-ray fluorescence data, examples of our ML methods transferable beyond neutrino physics
