@@ -7,7 +7,7 @@
   remove: true
 
 - id: doi:10.1038/s41586-024-08543-1
-  group: featured
+  group: highlight
   image: images/nature.jpg
   authors:
     - The KM3NeT Collaboration
