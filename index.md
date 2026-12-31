@@ -129,7 +129,7 @@ Open BSc, MSc and PhD topics in neutrino physics, machine learning and instrumen
 - **Since 2005** — founding group of the KM3NeT collaboration
 - **Hundreds** of Digital Optical Modules integrated and calibrated at DOMLab
 - **600 bar** pressure testing for deep-sea and other high-pressure components
-- **3,500 m** maximum operating depth of the detectors we analyse data from
+- **3,500 m** maximum operating depth of the sensors we analyse data from
 
 {% include section.html %}
 
