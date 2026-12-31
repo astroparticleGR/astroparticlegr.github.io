@@ -7,7 +7,7 @@
 
 We are the Astroparticle Physics group at the Institute of Nuclear and Particle Physics (INPP), NCSR "Demokritos", Athens. We search for cosmic neutrinos with the KM3NeT deep-sea telescopes in the Mediterranean, study neutrino interactions with ANNIE at Fermilab and Hyper-Kamiokande in Japan, and develop the machine-learning, statistical and instrumentation methods that turn faint detector signals into physics results.
 
-A founding group of the KM3NeT collaboration since 2005, we run the Digital Optical Modules Laboratory that has integrated and calibrated hundreds of the detector's optical modules, and we work on the Greek deep-sea site off Pylos.
+A founding group of the KM3NeT collaboration since 2005, we run the Digital Optical Modules Laboratory that has integrated and calibrated hundreds of the detector's optical modules, and we work at the Greek deep-sea site off Pylos on optical and acoustic sensing technologies.
 
 {% include section.html %}
 
@@ -112,6 +112,7 @@ Open BSc, MSc and PhD topics in neutrino physics, machine learning and instrumen
 ## Featured publications
 
 {% include list.html data="citations" component="citation" style="rich" filter="group == 'highlight'" headings=false %}
+
 {% include list.html data="citations" component="citation" style="rich" filter="group == 'featured'" headings=false %}
 
 {%
