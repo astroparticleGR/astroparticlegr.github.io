@@ -53,7 +53,7 @@ A graph neural network can reconstruct a neutrino's energy, but a physics measur
 
 {%
   include feature.html
-  image="images/research.jpg"
+  image="images/gnn.jpg"
   link="research"
   title="Can a neural network be trusted with a physics measurement?"
   flip=true
