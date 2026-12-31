@@ -5455,7 +5455,7 @@
   orcid: 0000-0003-2493-8039
   plugin: sources.py
   file: sources.yaml
-  group: featured
+  group: highlight
   image: images/nature.jpg
   tags:
   - KM3NeT
