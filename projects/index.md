@@ -7,7 +7,7 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-wrench" %}Projects
 
-From graph neural networks that reconstruct neutrino events, to open-source tools that make raw detector data ML-ready, to the integration and testing of deep-sea optical modules, our projects turn detector data into physics results, with applications beyond neutrino physics in imaging and sensing.
+We build optical and acoustic sensing instruments and the methods to characterise them, from the deep-sea optical modules of KM3NeT to autonomous hydrophones on the sea floor, together with the machine-learning tools that turn their data into physics results. Several of these methods carry over beyond neutrino physics, into spectral imaging and environmental monitoring.
 
 {% include tags.html tags="software, machine learning, instrumentation, environmental sensing, training" %}
 
