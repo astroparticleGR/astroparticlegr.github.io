@@ -130,14 +130,14 @@ Open BSc, MSc and PhD topics in neutrino physics, machine learning and instrumen
 
 - **Since 2005** — founding group of the KM3NeT collaboration
 - **Hundreds** of Digital Optical Modules integrated and calibrated at DOMLab
-- **600 bar** pressure testing for deep-sea and other high-pressure components
+- **600 bar** — pressure chamber for qualifying components to roughly 4,000 m depth
 - **3,500 m** operating depth of the sensors we analyse data from
 
 {% include section.html %}
 
 ## Areas of expertise
 
-- **Detector instrumentation and testing** — DOMLab integration and calibration of deep-sea optical modules, pressure testing to 600 bar for deep-sea and other high-pressure applications, automated photomultiplier characterisation
+- **Sensors instrumentation and testing** — Digital Optical Modules (DOM) Lab: integration and calibration of deep-sea optical modules, pressure testing of deep-sea components in a chamber rated to 600 bar, also available for other high-pressure qualification work, automated photomultiplier characterisation
 - **Machine learning for large-scale data** — graph and deep neural network reconstruction, per-event uncertainty estimation, explainability
 - **Acoustic and environmental sensing** — autonomous hydrophone networks, on-board data reduction, real-time source identification
 - **Open-source tools** — [ROOT2Data](https://github.com/appINPP/root2data) for ML-ready conversion of detector data and [SpecCluster](https://doi.org/10.5281/zenodo.17579433) for spectral clustering of X-ray fluorescence data, examples of our ML methods transferable beyond neutrino physics
