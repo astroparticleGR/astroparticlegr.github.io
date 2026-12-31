@@ -111,7 +111,7 @@ Open BSc, MSc and PhD topics in neutrino physics, machine learning and instrumen
 
 ## Featured publications
 
-{% include list.html data="citations" component="citation" style="rich" filter="group == 'featured'" %}
+{% include list.html data="citations" component="citation" style="rich" filter="group == 'featured'" headings=false %}
 
 {%
   include button.html
