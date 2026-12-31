@@ -130,7 +130,7 @@ Open BSc, MSc and PhD topics in neutrino physics, machine learning and instrumen
 
 - **Since 2005** — founding group of the KM3NeT collaboration
 - **Hundreds** of Digital Optical Modules integrated and calibrated at DOMLab
-- **600 bar** — pressure chamber for qualifying components to roughly 4,000 m depth
+- **600 bar** — pressure chamber for deep-sea component testing, well beyond the 3,500 m operating depth of KM3NeT/ARCA
 - **3,500 m** operating depth of the sensors we analyse data from
 
 {% include section.html %}
